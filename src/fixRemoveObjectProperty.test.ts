@@ -8,7 +8,7 @@ vi.mock('../src/removeObjectProperty', () => ({
   removeObjectProperty: vi.fn(),
 }));
 
-describe('fixRemoveObjectProperty', () => {
+describe(fixRemoveObjectProperty, () => {
   it('should call removeObjectProperty with the correct arguments when the fixer function is invoked', () => {
     const mockContext = {} as Rule.RuleContext;
     const mockFixer = {} as Rule.RuleFixer;
