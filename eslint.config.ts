@@ -93,6 +93,10 @@ const config: Linter.Config[] = defineConfig(
   {
     extends: [vitest.configs.recommended],
     files: ['**/*.test.*'],
+    rules: {
+      'vitest/prefer-describe-function-title': 'error',
+      'vitest/require-top-level-describe': 'error',
+    },
     settings: {
       vitest: { typecheck: true },
     },

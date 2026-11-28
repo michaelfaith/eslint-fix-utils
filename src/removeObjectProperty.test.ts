@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from 'vitest';
 
 import { removeObjectProperty } from '../src/removeObjectProperty';
 
-describe('removeObjectProperty', () => {
+describe(removeObjectProperty, () => {
   it('should remove the property and trailing comma when it is not the last property', () => {
     const mockContext = {
       sourceCode: {

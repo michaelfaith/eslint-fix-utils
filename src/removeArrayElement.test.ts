@@ -8,7 +8,7 @@ import {
   removeArrayElement,
 } from './removeArrayElement';
 
-describe('removeArrayElement', () => {
+describe(removeArrayElement, () => {
   it('should throw an error if the element is null', () => {
     const mockContext = {
       sourceCode: {
