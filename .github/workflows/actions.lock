@@ -22,7 +22,7 @@ workflows:
         - 'joshuakgoldberg/all-contributors-auto-action@v0.7.0'
         - 'pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1'
     '.github/workflows/octoguide.yml':
-        - 'octoguide/bot@0.33.3'
+        - 'octoguide/bot@0.33.4'
     '.github/workflows/pr-review-requested.yml': []
     '.github/workflows/release.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -94,9 +94,9 @@ dependencies:
         commit: 'sha1-7ad606f1e21df2119da8be99b763f282a670a1c5'
         owner_id: 5337152
         repo_id: 1183120486
-    'octoguide/bot@0.33.3':
-        ref: '0.33.3'
-        commit: 'sha1-95f70efd5aebcda2de8595fbd0a413db48bcfd58'
+    'octoguide/bot@0.33.4':
+        ref: '0.33.4'
+        commit: 'sha1-57a4b52f285ecbca1504f8449feb03a7674df975'
         owner_id: 231299902
         repo_id: 964218711
     'peakoss/anti-slop@v0.4.0':
