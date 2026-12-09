@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.5.0](https://github.com/michaelfaith/eslint-fix-utils/compare/v0.4.4...v0.5.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* make `@types/estree` a non-optional peer dep ([#959](https://github.com/michaelfaith/eslint-fix-utils/issues/959))
+
+### Bug Fixes
+
+* make `@types/estree` a non-optional peer dep ([#959](https://github.com/michaelfaith/eslint-fix-utils/issues/959)) ([08e4462](https://github.com/michaelfaith/eslint-fix-utils/commit/08e4462e1ee9c6157b57c124dcefc6d1d6f20c84))
+
 ## [0.4.4](https://github.com/michaelfaith/eslint-fix-utils/compare/v0.4.3...v0.4.4) (2026-09-19)
 
 
