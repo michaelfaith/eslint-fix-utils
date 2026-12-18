@@ -48,10 +48,10 @@ export function* removeArrayElement(
   }
 }
 
-function getElementAndIndex(
+const getElementAndIndex = (
   elements: (ArrayElement | null)[],
   elementOrIndex: ArrayElement | number,
-) {
+) => {
   if (typeof elementOrIndex === 'number') {
     return [elements[elementOrIndex], elementOrIndex] as const;
   }
@@ -63,4 +63,4 @@ function getElementAndIndex(
   }
 
   return [elements[index], index] as const;
-}
+};
