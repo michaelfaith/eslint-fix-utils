@@ -45,7 +45,7 @@
     "@eslint/markdown": "9.0.0",
     "@types/estree": "1.0.11",
     "@types/node": "26.6.12",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/eslint-plugin": "1.6.28",
     "console-fail-test": "0.10.0",
