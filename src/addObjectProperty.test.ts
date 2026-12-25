@@ -2,7 +2,7 @@ import type { Rule } from 'eslint';
 import type * as ESTree from 'estree';
 import { describe, expect, it, vi } from 'vitest';
 
-import { addObjectProperty } from '../src/addObjectProperty';
+import { addObjectProperty } from '../src/addObjectProperty.ts';
 
 describe(addObjectProperty, () => {
   it('should add a property to an empty object', () => {

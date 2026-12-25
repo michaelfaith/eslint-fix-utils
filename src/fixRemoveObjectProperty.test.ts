@@ -1,10 +1,10 @@
 import type { Rule } from 'eslint';
 import { describe, expect, it, vi } from 'vitest';
 
-import { fixRemoveObjectProperty } from './fixRemoveObjectProperty';
-import { type ObjectProperty, removeObjectProperty } from './removeObjectProperty';
+import { fixRemoveObjectProperty } from './fixRemoveObjectProperty.ts';
+import { type ObjectProperty, removeObjectProperty } from './removeObjectProperty.ts';
 
-vi.mock('../src/removeObjectProperty', () => ({
+vi.mock('../src/removeObjectProperty.ts', () => ({
   removeObjectProperty: vi.fn(),
 }));
 

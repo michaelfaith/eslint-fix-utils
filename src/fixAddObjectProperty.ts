@@ -1,7 +1,7 @@
 import type { Rule } from 'eslint';
 import type * as ESTree from 'estree';
 
-import { addObjectProperty } from './addObjectProperty';
+import { addObjectProperty } from './addObjectProperty.ts';
 
 /**
  * Given an ObjectExpression and the key and value of a property,

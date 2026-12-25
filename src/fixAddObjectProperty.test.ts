@@ -2,10 +2,10 @@ import type { Rule } from 'eslint';
 import type * as ESTree from 'estree';
 import { describe, expect, it, vi } from 'vitest';
 
-import { addObjectProperty } from './addObjectProperty';
-import { fixAddObjectProperty } from './fixAddObjectProperty';
+import { addObjectProperty } from './addObjectProperty.ts';
+import { fixAddObjectProperty } from './fixAddObjectProperty.ts';
 
-vi.mock('../src/addObjectProperty', () => ({
+vi.mock('../src/addObjectProperty.ts', () => ({
   addObjectProperty: vi.fn(),
 }));
 

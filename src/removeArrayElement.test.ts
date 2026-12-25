@@ -6,7 +6,7 @@ import {
   type ArrayElement,
   type ArrayElementsOrParent,
   removeArrayElement,
-} from './removeArrayElement';
+} from './removeArrayElement.ts';
 
 describe(removeArrayElement, () => {
   it('should throw an error if the element is null', () => {

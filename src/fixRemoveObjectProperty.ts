@@ -1,6 +1,6 @@
 import type { Rule } from 'eslint';
 
-import { type ObjectProperty, removeObjectProperty } from './removeObjectProperty';
+import { type ObjectProperty, removeObjectProperty } from './removeObjectProperty.ts';
 
 /**
  * Given an ObjectProperty, this function returns a fixer function that you can

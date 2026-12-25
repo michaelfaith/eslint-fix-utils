@@ -4,7 +4,7 @@ import {
   type ArrayElement,
   type ArrayElementsOrParent,
   removeArrayElement,
-} from './removeArrayElement';
+} from './removeArrayElement.ts';
 
 /**
  * Given an ArrayExpression or the list of elements an ArrayExpression has, and
