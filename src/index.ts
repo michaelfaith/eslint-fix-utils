@@ -1,10 +1,10 @@
-export { addObjectProperty } from './addObjectProperty';
-export { fixAddObjectProperty } from './fixAddObjectProperty';
-export { fixRemoveArrayElement } from './fixRemoveArrayElement';
-export { fixRemoveObjectProperty } from './fixRemoveObjectProperty';
+export { addObjectProperty } from './addObjectProperty.ts';
+export { fixAddObjectProperty } from './fixAddObjectProperty.ts';
+export { fixRemoveArrayElement } from './fixRemoveArrayElement.ts';
+export { fixRemoveObjectProperty } from './fixRemoveObjectProperty.ts';
 export {
   type ArrayElement,
   type ArrayElementsOrParent,
   removeArrayElement,
-} from './removeArrayElement';
-export { type ObjectProperty, removeObjectProperty } from './removeObjectProperty';
+} from './removeArrayElement.ts';
+export { type ObjectProperty, removeObjectProperty } from './removeObjectProperty.ts';

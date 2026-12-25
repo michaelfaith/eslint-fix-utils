@@ -1,10 +1,10 @@
 import type { Rule } from 'eslint';
 import { describe, expect, it, vi } from 'vitest';
 
-import { fixRemoveArrayElement } from './fixRemoveArrayElement';
-import { type ArrayElementsOrParent, removeArrayElement } from './removeArrayElement';
+import { fixRemoveArrayElement } from './fixRemoveArrayElement.ts';
+import { type ArrayElementsOrParent, removeArrayElement } from './removeArrayElement.ts';
 
-vi.mock('../src/removeArrayElement', () => ({
+vi.mock('../src/removeArrayElement.ts', () => ({
   removeArrayElement: vi.fn(),
 }));
 
