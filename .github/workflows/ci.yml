@@ -109,7 +109,7 @@ jobs:
     steps:
       - uses: $/.github/actions/setup
       - run: pnpm run test --coverage
-      - uses: codecov/codecov-action@v7.1.1
+      - uses: codecov/codecov-action@v7.2.0
         with:
           fail_ci_if_error: true
           use_oidc: true
